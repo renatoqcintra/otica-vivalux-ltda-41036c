@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otica Vivalux Ltda</title>
+<meta name="description" content="Otica Vivalux Ltda — Ótica — em Centro, São José do Rio Preto — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%230d0e12%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%23f3f1e8%22%3EOV%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#0d0e12; --fg:#f3f1e8; --muted:#9b9a8c; --line:#2a2c33; --ivory:#f3f1e8; --graphite:#1d1f24; --electric:#3a7bff; --display:'Syne', 'Bebas Neue', sans-serif; --body:'Sora', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+header .brand{font-family:var(--display);font-size:1.4rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ivory)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase}
+.hero{padding:80px 0;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:48px 0}}
+.eyebrow{display:inline-block;color:var(--electric);font-family:var(--display);font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:var(--display);font-size:clamp(2.8rem,7vw,6rem);line-height:.95;margin:0 0 22px;color:var(--ivory);font-weight:700;letter-spacing:-.02em}
+.name-long{font-size:clamp(2.2rem,5vw,3.6rem)}
+.intro{font-size:1.1rem;color:var(--muted);max-width:48ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 28px;background:var(--electric);color:#fff;border-radius:0;text-decoration:none;font-weight:700;border:none;cursor:pointer;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;font-family:var(--display)}
+.btn.outline{background:transparent;border:1px solid var(--electric);color:var(--electric)}
+.hero-photo,.hero-fallback{aspect-ratio:1/1;background:var(--graphite);overflow:hidden;border:1px solid var(--line)}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:var(--electric)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--electric);font-family:var(--display);font-size:1.05rem;letter-spacing:.05em;text-transform:uppercase}
+.proof strong{color:var(--ivory);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.6rem;margin:0 0 28px;color:var(--ivory);font-weight:700;letter-spacing:-.01em}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.services li{padding:28px;background:var(--graphite);border:1px solid var(--line)}
+.services li strong{display:block;font-family:var(--display);font-size:1.4rem;margin-bottom:6px;color:var(--electric);font-weight:700}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.steps li{padding:28px;background:var(--graphite);border:1px solid var(--line)}
+.steps li .num{display:block;font-family:var(--display);font-size:3rem;color:var(--electric);line-height:1;margin-bottom:6px;font-weight:700}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{padding:28px;background:var(--graphite);border:1px solid var(--line)}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--electric);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse;background:var(--graphite);border:1px solid var(--line)}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400}
+.hours tr.is-today th{color:var(--electric);font-family:var(--display);letter-spacing:.05em;text-transform:uppercase}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border:1px solid var(--line);font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem;color:var(--ivory);letter-spacing:.05em;text-transform:uppercase}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--electric);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:700}
+.cta .btn{background:var(--ivory);color:var(--electric)}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-family:var(--display);letter-spacing:.05em;text-transform:uppercase}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #0d0e12;
+  --g-ink: #f3f1e8;
+  --g-muted: color-mix(in srgb, #f3f1e8 50%, #0d0e12);
+  --g-line: color-mix(in srgb, #f3f1e8 12%, #0d0e12);
+  --g-card: color-mix(in srgb, #0d0e12 70%, #f3f1e8 4%);
+  --sans: 'Syne', 'Sora', system-ui, sans-serif;
+  --serif: 'Syne', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Otica Vivalux Ltda</div><nav><a href="#sobre">Sobre</a><a href="#visao">Visao</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Otica · Centro, São José do Rio Preto</span>
+    <h1 class="">Otica Vivalux Ltda: visao nitida, estetica a seu gosto</h1>
+    <p class="intro">Em Centro, São José do Rio Preto, exame de vista, lentes de grau e sol.</p>
+    <a href="#contato" class="btn">Agendar exame</a>
+    <p class="proof"><strong>5,0</strong> com 36 avaliacoes no Google</p>
+  </div>
+  <div><img class="hero-photo" src="assets/foto-1.jpg" alt="Otica Vivalux Ltda" loading="eager" decoding="async"></div>
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Centro, São José do Rio Preto, exame de vista, lentes de grau e sol.</p></section>
+
+<section id="visao"><h2>Visao</h2><ul class="services"><li><strong>Exame de vista</strong><span>Com optometrista habilitado.</span></li><li><strong>Oculos de grau</strong><span>Armacoes e lentes sob receita.</span></li><li><strong>Sol</strong><span>Marcas e protecao UV.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Exame</strong><div>Avaliacao optometrica.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Escolha</strong><div>Armacao e lente adequadas.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Entrega</strong><div>Ajuste e orientacao.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">RM</span><div><strong>Rodolfo Miguel</strong><span class="when">6 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Tive uma excelente experiência com o Sr Caio e a Rosângela, desde o atendimento prévio no WhatsApp e principalmente na loja. Preço super justo e tempo de entrega ótimo. Indico tranquilamente!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">IS</span><div><strong>Ismael santos</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ótimo atendimento. Pessoal atencioso. Minha filha, esposa, sogra e cunhadas fazem óculos a muito tempo com eles. Dou nota 10.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AL</span><div><strong>Arthur Lima</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Atendimento muito bom e agil! Fizeram meus óculos rapidinho e foram muito transparentes no atendimento! Parabéns!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">MC</span><div><strong>Magali Curtolo</strong><span class="when">7 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Atendimento diferenciado, transparecia e bons conselhos. Recomendo. Lugar de total transparência e confiança. Acolhimento ímpar. Super indico. Minha família é cliente fiel.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AL</span><div><strong>Ana Laura Rodrigues da Silva</strong><span class="when">10 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Indico demais! Não conhecia a ótica, encontrei pelo google. Atendimento excepcional, Rosângela foi uma querida! Atendimento e serviço extremamente rápido, de qualidade e valor justo :)</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>08:30–17:30</td></tr><tr class=" "><th>Terca</th><td>08:30–17:30</td></tr><tr class=" "><th>Quarta</th><td>08:30–17:30</td></tr><tr class=" "><th>Quinta</th><td>08:30–17:30</td></tr><tr class="is-today "><th>Sexta <em>hoje</em></th><td>08:30–17:30</td></tr><tr class=" "><th>Sabado</th><td>08:30–12:30</td></tr><tr class=" is-closed"><th>Domingo</th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Atende crianca?</summary><p>Sim.</p></details><details class="faq-item"><summary>Aceita receita de fora?</summary><p>Sim.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do Otica Vivalux Ltda no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-proxy/AJKnRABNiv52cic50cgQmCJlqMc1nwEKFgLoR4TOjzL0DOrFKNTCgf5icJhw4J22y62E76ljDK_MfdjQNVbfEpoC3lYlqPhxKUj1F9oi6ID5vwO4OnvJ33PRZ4I22cdgScb4ZUMJuycdQapHXx8bV1QClYSiYlQjpCehKTtFC7bL7LAGluTRgtOZ0EBeUV0cBmn3OsrAkFANNg=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Otica Vivalux Ltda — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi099WGMxDlYnmXgCxSU6K6fjVJIvnhg1Bsl7UjMwBsHDNf7qy0YXz-7CkKOYHQr81-WR9toNJVig-ZgHp2x3qY5tOg_-6AU4_x9FHeXTmwDdNYE0fD2vkAgMAFODBDGF7Y4s1fd4TPq6Y=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Otica Vivalux Ltda — Foto de Rodolfo Miguel no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Rodolfo Miguel no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjWdlyOI7RJq_16eaUAk_rQY_1Xsrp17AOth-wm5Wmooz97AWx2_=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Otica Vivalux Ltda — Foto de Arthur Lima no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Arthur Lima no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocLJP2X3wwN27-3XPG9XhA-ajlEJW9OXYD1f3h0igov5G1E7=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.png" alt="Otica Vivalux Ltda — Foto de Ismael santos no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Ismael santos no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. XV de Novembro, 3192 - Centro, Centro, São José do Rio Preto - São Paulo, 15015-110</p>
+        <p><strong>Plus Code:</strong> 5JP9+GJ Centro, São José do Rio Preto - SP</p>
+        <p><strong>Coordenadas:</strong> -20.8136406, -49.3808819</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-20.8136406,-49.3808819" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Otica+Vivalux+Ltda/@-20.81259,-49.38042,13z/data=!4m6!3m5!1s0x94bdad5c03ed3cb9:0x33f492acf9828038!8m2!3d-20.8136406!4d-49.3808819!16s%2Fg%2F11b6__mr4f?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:17991178771">(17) 99117-8771</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5517991178771" target="_blank" rel="noopener">(17) 99117-8771</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Ótica</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–17:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–17:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–17:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–17:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–17:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-ink)">08:30–12:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>36 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:100%"></i></span><span style="text-align:right;color:var(--g-muted)">100%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Otica+Vivalux+Ltda/@-20.81259,-49.38042,13z/data=!4m6!3m5!1s0x94bdad5c03ed3cb9:0x33f492acf9828038!8m2!3d-20.8136406!4d-49.3808819!16s%2Fg%2F11b6__mr4f?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJuTztA1ytvZQROICC-ayS9DM<br><strong>CID:</strong> 3743778461869834296<br><strong>Data ID:</strong> 0x94bdad5c03ed3cb9:0x33f492acf9828038<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Otica Vivalux Ltda (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 18/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Agendar exame</h2><a href="https://wa.me/5517991178771" class="btn">Agendar exame</a></section>
+<footer><div>© 2026 Otica Vivalux Ltda — Centro, São José do Rio Preto</div><div><a href="https://www.google.com/maps/place/Otica+Vivalux+Ltda/@-20.81259,-49.38042,13z/data=!4m6!3m5!1s0x94bdad5c03ed3cb9:0x33f492acf9828038!8m2!3d-20.8136406!4d-49.3808819!16s%2Fg%2F11b6__mr4f?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Otica Vivalux Ltda","telephone":"(17) 99117-8771","address":{"@type":"PostalAddress","streetAddress":"R. XV de Novembro, 3192 - Centro","addressLocality":"São José do Rio Preto","addressRegion":"São Paulo","postalCode":"15015-110","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":36},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.png"],"geo":{"@type":"GeoCoordinates","latitude":-20.8136406,"longitude":-49.3808819},"sameAs":["https://www.google.com/maps/place/Otica+Vivalux+Ltda/@-20.81259,-49.38042,13z/data=!4m6!3m5!1s0x94bdad5c03ed3cb9:0x33f492acf9828038!8m2!3d-20.8136406!4d-49.3808819!16s%2Fg%2F11b6__mr4f?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/Otica+Vivalux+Ltda/@-20.81259,-49.38042,13z/data=!4m6!3m5!1s0x94bdad5c03ed3cb9:0x33f492acf9828038!8m2!3d-20.8136406!4d-49.3808819!16s%2Fg%2F11b6__mr4f?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJuTztA1ytvZQROICC-ayS9DM / 3743778461869834296 / 0x94bdad5c03ed3cb9:0x33f492acf9828038","knowsAbout":["Ótica"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Estacionamento com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:30","closes":"12:30"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Rodolfo Miguel"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Tive uma excelente experiência com o Sr Caio e a Rosângela, desde o atendimento prévio no WhatsApp e principalmente na loja. Preço super justo e tempo de entrega ótimo. Indico tranquilamente!","datePublished":"2026-06-05T20:34:53.859742Z"},{"@type":"Review","author":{"@type":"Person","name":"Ismael santos"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ótimo atendimento. Pessoal atencioso. Minha filha, esposa, sogra e cunhadas fazem óculos a muito tempo com eles. Dou nota 10.","datePublished":"2026-10-03T13:06:54.386067Z"},{"@type":"Review","author":{"@type":"Person","name":"Arthur Lima"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Atendimento muito bom e agil! Fizeram meus óculos rapidinho e foram muito transparentes no atendimento! Parabéns!","datePublished":"2026-09-18T16:33:14.217179Z"},{"@type":"Review","author":{"@type":"Person","name":"Magali Curtolo"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Atendimento diferenciado, transparecia e bons conselhos. Recomendo. Lugar de total transparência e confiança. Acolhimento ímpar. Super indico. Minha família é cliente fiel.","datePublished":"2026-05-07T21:49:32.700693Z"},{"@type":"Review","author":{"@type":"Person","name":"Ana Laura Rodrigues da Silva"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Indico demais! Não conhecia a ótica, encontrei pelo google. Atendimento excepcional, Rosângela foi uma querida! Atendimento e serviço extremamente rápido, de qualidade e valor justo :)","datePublished":"2026-02-09T15:54:37.276069Z"}]}</script>
+</body>
+</html>
